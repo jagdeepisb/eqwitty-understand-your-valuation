@@ -78,3 +78,13 @@ Exercise one unit below, at and above conversion parity after debt. Remove the e
 | | | | | | | | |
 
 Record the weakest printed size, actual fonts, unresolved exceptions and release status. Keep this sheet private.
+
+## Decision check
+
+Show the implied issue price separately from independent business value. For each proposed, smaller, delayed and alternative round, rebuild the cash path from pre-close commitments, net primary proceeds on the actual clearing date, mandatory debt payoffs, fees and operating outflows. Exclude secondary sales and restricted proceeds. Check the reserve before and after each event. Link the minimum headroom and first breach to the decision. A smaller round that leaves a shortfall must be marked insufficient even when dilution improves. Quantify the additional net amount and deadline. Reconcile new shares, convertible debt, pool top-up, fully diluted ownership, preference rights and proceeds. Withhold unsupported pricing or coverage.
+
+Scenario | issue price | independent evidence | net cash and date | minimum headroom | first breach | remedy and date | pool | dilution | rights | decision
+
+Compare the expected source count with loaded and processed rows. State all row or event limits. Expand formulas, checks, charts and print ranges for the full dataset or withhold the affected result. Never truncate silently. For each shared figure record source locator, entity, period, currency, unit, claim, output, variance and explanation. Preserve both values when sources disagree. Show what changes the decision.
+
+Expected rows | loaded | processed | limits and exceptions | affected result | review owner and date

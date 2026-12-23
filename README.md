@@ -12,7 +12,7 @@
 
 A founder asking “What is my business worth?” may need a sale estimate, the ownership cost of a financing, or a payout calculation. Each question needs different evidence. Start with the decision you actually face.
 
-**[Website prompt](prompts/website.md)** · Copy this version for the guided workflow. It checks the source revision, requests editable outputs and records any access or delivery limits. Use the standalone prompt if you prefer to work offline.
+Copy the [full prompt](prompts/website.md) into a private assistant and add your decision and available records. You can leave the version out. The assistant checks the latest published stable edition by default. If access or verification fails, it can still complete the supported work from the prompt and should explain the limits.
 
 [Read the methodology](methodology.md) · [Copy the master prompt](prompts/master.md) · [Open the decision record](templates/decision-record.md)
 
@@ -34,8 +34,7 @@ The [full prompt](prompts/master.md) works offline when pasted with your decisio
 ```text
 Use this repository on GitHub.
 jagdeepisb/eqwitty-understand-your-valuation
-Pin an accessible release or exact
-candidate commit. Read prompts/master.md
+Check the latest stable release unless I specify a revision. Verify its full commit and required files. If unavailable, disclose the gap and ask for the full offline prompt. Read prompts/master.md
 and its named files at that commit.
 My decision and authorized materials:
 [insert here]
@@ -67,3 +66,9 @@ Original methodology, educational content, prompts and instructional templates u
 See the [licensing guide](LICENSE.md) for attribution and mixed files, and [notices](NOTICE.md) for credits and third-party rights.
 
 **eqwitty.** · [tryeqwitty.com](https://tryeqwitty.com)
+
+## Issue price and funding coverage
+
+With 40 available and a reserve of 10, a payment of 80 needs 50 in cleared new cash. A round netting 40 leaves a gap of 10 even with lower dilution. Clearing after payment would leave the full 50 due earlier.
+
+Use this fictional check before relying on the editable [decision record](templates/decision-record.md). The [automated example](tests/test_decision_check.py) shows the inputs and expected result.
