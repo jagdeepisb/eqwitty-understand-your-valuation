@@ -1,0 +1,15 @@
+{
+  "method": "FCFF",
+  "discount_basis": "WACC",
+  "as_of": "2030-06-30",
+  "units": "nominal USD thousands",
+  "years": [
+    {"end": "2031-06-30", "ebit": 160, "operating_cash_tax": 40, "depreciation": 40, "capex": 65, "increase_in_wc": 15},
+    {"end": "2032-06-30", "ebit": 176, "operating_cash_tax": 44, "depreciation": 44, "capex": 70, "increase_in_wc": 18}
+  ],
+  "wacc": 0.10,
+  "stable_growth": 0.02,
+  "incremental_roic": 0.10,
+  "surplus_cash": 50,
+  "funded_debt": 200
+}

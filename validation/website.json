@@ -1,0 +1,29 @@
+{
+  "repository": "eqwitty-understand-your-valuation",
+  "website_sha256": "8d05c188d3c4578bff7f6b9db8b303e66c8659d0dbd54c50472aabe464c10e83",
+  "master_sha256": "8cd4e080f6f882e6723a998119c7ffc07d11a4e5281db69d3caabc834370c8c2",
+  "required": [
+    "AGENTS.md",
+    "README.md",
+    "prompts/website.md",
+    "prompts/master.md",
+    "methodology.md",
+    "templates/decision-record.md",
+    "RELEASE.md",
+    "handbook/operating.md",
+    "handbook/rights.md",
+    "handbook/offer-and-funding.md"
+  ],
+  "files_sha256": {
+    "AGENTS.md": "d146012e760021d952e0d5021fe970b9b03d33301f8d1633bc55b68e8909906b",
+    "README.md": "9dcdced3e5e96ad650fb72052d0fcc1d7e42e3077b65332dc69c0618e6760146",
+    "prompts/website.md": "8d05c188d3c4578bff7f6b9db8b303e66c8659d0dbd54c50472aabe464c10e83",
+    "prompts/master.md": "8cd4e080f6f882e6723a998119c7ffc07d11a4e5281db69d3caabc834370c8c2",
+    "methodology.md": "927cb27bc42a9689586ee1dbee190354d8397249c9227ece297df15e83a60953",
+    "templates/decision-record.md": "020f155548eae462e4adff67808696dba2c356129a1658a236abfa7de0fc3e0b",
+    "RELEASE.md": "e34c1ee395018a89e168fe65a3acc09b23636e42ad52301b5a12876284fc5ef7",
+    "handbook/operating.md": "7e793d112757fb957ccbad31ef8466b3bdc1ae396158b2b1cffc86b7e4701a86",
+    "handbook/rights.md": "c9811f13b1a2ef014313a9ae121ec499788ba778b9050eb0394e3976c7ce2bfd",
+    "handbook/offer-and-funding.md": "427f328296b10ba5984c8959e5b8bb36b9b621fdc6ac8f34991b5b9b45c096fd"
+  }
+}
