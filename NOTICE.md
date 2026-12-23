@@ -22,3 +22,5 @@ The public Eqwitty report kit identifies the upstream **static** fonts. The outl
 | --- | --- | --- |
 | Space Grotesk Bold 2.000. Wordmark and bold display line. | [SpaceGrotesk-Bold.ttf](https://github.com/floriankarsten/space-grotesk/blob/03507d024a01282884232081fc6011c09ff4e849/fonts/ttf/static/SpaceGrotesk-Bold.ttf) · `7209bbb75fc0f5c546a5f5773b0db74ffc6abf04c2148c1105cace5765a96bdb` | Copyright 2020 The Space Grotesk Project Authors. [SIL Open Font License 1.1](https://github.com/floriankarsten/space-grotesk/blob/03507d024a01282884232081fc6011c09ff4e849/OFL.txt) |
 | DM Sans Regular 4.004. Regular display line, labels and caption. | [DMSans-Regular.ttf](https://github.com/googlefonts/dm-fonts/blob/4412393b7d2de9fe7a92064c2dce9b5af5d7fd26/Sans/fonts/ttf/DMSans-Regular.ttf) · `a95a338942aa357145427be7c963ff691f9fe859c3512d9c0483e1914d57a208` | Copyright 2014 The DM Sans Project Authors. [SIL Open Font License 1.1](https://github.com/googlefonts/dm-fonts/blob/4412393b7d2de9fe7a92064c2dce9b5af5d7fd26/Sans/OFL.txt) |
+
+See the [licensing guide](LICENSE.md) for mixed files, attribution and reserved brand rights.
